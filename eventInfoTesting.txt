@@ -1,5 +1,5 @@
 Event: Jolly 2026, 01/04/2027
-Next Event: New Years 2027, 01/15/2027
+Next Event: New Years 2027, 01/16/2027
 Last Event: SpookFest 2026
 TP Multi: 1.25, 1.1
 EXP Multi: 1.1, 1.05

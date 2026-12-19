@@ -1,3 +1,31 @@
+Jolly 2025 (Event)
+ (December 19th, 2026)
+Running from December 19th > January 16th
+- 25% TP Boost
+- 30% Store Sale
+- 10% EXP Boost
+- 15% Zeni Boost
+- Jolly Rank Returns
+  - Supporter+ Perks, Jolly Weekly Kit, and Jolly Particles
+- Event Unique Cosmetics
+- Jolly Weekly Kit (Also from Jolly Rank)
+- 6 Stars of Jolly Challengers
+- Daily Missions Bonus
+- Jolly Present Drops
+- Jolly Gift Box
+- x3 Cosmetic T-Shirts
+- Santa & Elf Outfit, including Hats
+
+Unique Hair for all Transformations
+ (December 18th, 2026)
+A look at Unique Hair for each Transformation, for Humans, Saiyans, and Half-Saiyans coming in the upcoming Training Update.
+https://www.youtube.com/watch?v=1ZNrb6fHuLY
+
+The potential of Leaving 1.7.10 - Upgrade Log #1
+ (December 10th, 2026)
+I started messing around with getting a testing server setup on MC Version 26.2.
+https://www.youtube.com/watch?v=dzjJUp-XJz0
+
 All about the new Training Update - Dev log #37
  (December 3rd, 2026)
 The first Dev-Log for the Training Update, introducing all the goals of the 1.4 / Training Update without going into too much depth on any specific one.
@@ -8,6 +36,8 @@ SpookFest 2026 (Event)
 Running from November 6th > December 4th
 - 25% TP Boost
 - 25% Store Sale
+- 10% EXP Boost
+- 15% Zeni Boost
 - (NEW) Spook Ki Scythe (Beating the Spook Quest #11 on Spook Difficulty)
 - (NEW) Witch Hat (Jack o' Pot)
 - (NEW) Hockey Mask (Jack o' Pot)
